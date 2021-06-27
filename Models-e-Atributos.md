@@ -5,7 +5,6 @@
 - **name**:_string_
 - **email**:_string_
 - **phone**:_string_
-- **address**:_references_
 - **status**:_integer_ (active, inactive, blocked)
 - **fidelity**:_integer_ (never_bought, new, variable, high_fidelity)
 - **type**:_integer_ (regular, admin, deliver)
@@ -18,6 +17,7 @@
 - **city**:_string_
 - **state**:_string_
 - **cep**:_string_
+- **customer**:_references_
 
 ### Category
 - **name**:_string_
