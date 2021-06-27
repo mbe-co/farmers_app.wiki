@@ -1,4 +1,4 @@
-### Custumer/User
+### Customer/User
 - **login**:_string_
 - **password**:_string_
 - **confirm_password**:_string_
