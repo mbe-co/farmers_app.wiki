@@ -9,7 +9,6 @@
 - **status**:_integer_ (active, inactive, blocked)
 - **fidelity**:_integer_ (never_bought, new, variable, high_fidelity)
 - **type**:_integer_ (regular, admin, deliver)
-- **avatar** (porém heroku não permite ActiveStorage)
 
 ### Address
 - **street**:_string_
