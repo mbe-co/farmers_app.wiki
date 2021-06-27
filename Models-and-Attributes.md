@@ -1,31 +1,40 @@
-###Custumer/User
-- login:string
-- password:string
-- confirm_password:string
-- name:string
-- email:string
-- phone:string
-- address:references
-- status:integer (active, inactive, blocked)
-- fidelity:integer (never_bought, new, variable, high_fidelity)
-- type:integer (regular, admin, deliver)
-- avatar (porém heroku não permite ActiveStorage)
+### Custumer/User
+- **login**:_string_
+- **password**:_string_
+- **confirm_password**:_string_
+- **name**:_string_
+- **email**:_string_
+- **phone**:_string_
+- **address**:_references_
+- **status**:_integer_ (active, inactive, blocked)
+- **fidelity**:_integer_ (never_bought, new, variable, high_fidelity)
+- **type**:_integer_ (regular, admin, deliver)
+- **avatar** (porém heroku não permite ActiveStorage)
 
-###Product
-- name:string
-- category:references
-- status:integer
+### Address
+- **street**:_string_
+- **number**:_string_
+- **complement**:_string_
+- **neighborhood**:_string_
+- **city**:_string_
+- **state**:_string_
+- **cep**:_string_
 
-###Order
-- custumer:references
-- date:datetime
-- due_date:datetime
-- status:integer (confirmed, payed, delivered)
-- product:references.  <----- tive dúvidas nesse nxn
+### Product
+- **name**:_string_
+- **category**:_references_
+- **status**:_integer_
 
-###OrderProduct
-- order:references
-- product:references
-- quantity:integer
-- price:decimal{14,2}
+### Order
+- **custumer**:_references_
+- **date**:_datetime_
+- **due_date**:_datetime_
+- **status**:_integer_ (confirmed, payed, delivered)
+- **product**:_references_  <----- tive dúvidas nesse nxn
+
+### OrderProduct
+- **order**:_references_
+- **product**:_references_
+- **quantity**:_integer_
+- **price**:_decimal{14,2}_
 
