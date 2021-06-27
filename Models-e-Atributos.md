@@ -20,6 +20,9 @@
 - **state**:_string_
 - **cep**:_string_
 
+### Category
+- **name**:_string_
+
 ### Product
 - **name**:_string_
 - **category**:_references_
