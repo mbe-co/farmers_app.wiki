@@ -1,4 +1,4 @@
-## Jow
+## Consumidor
 - cadastrar conta    ---> recebe email de boas vindas
 - fazer login
 - editar perfil
@@ -12,7 +12,7 @@
 - continuar compra
 - realizar compra   ----> recebe email com confirmação de compra
 
-## Lari
+## Administrador
 - clientes
   - visualizar clientes
   - bloquear cliente
@@ -25,7 +25,6 @@
 - pedidão
   - ver pedidão
   - ver histórico de pedidões
-  - adicionar valores dos pedidões
 - financeiro(dashboard e relatórios) - mensal
   - quantidade de pedidos
   - valor faturado
@@ -34,7 +33,11 @@
   - quantidade de produtos vendidos
   - quantidade de clientes ativos (que fizeram compras naquele mês)
 
-## John
+## Comprador
+  - ver pedidão
+  - adicionar valores dos produtos no pedidão
+
+## Entregador
 - ver lista de pedidos
 - por em ordem de entrega pedidos
 - visualizar detalhes do pedido
