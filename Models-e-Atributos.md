@@ -7,7 +7,7 @@
 - **phone**:_string_
 - **status**:_integer_ (active, inactive, blocked)
 - ~~**fidelity**:_integer_ (never_bought, new, variable, high_fidelity)~~
-- **authorization**:_integer_ (regular, admin, deliver)
+- **authorization**:_integer_ (regular, admin, operator)
 
 ### Address
 - **street**:_string_
