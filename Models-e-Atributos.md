@@ -1,4 +1,11 @@
-### Customer/User
+### User
+- **email**:_string_
+- **password**:_string_
+- **confirm_password**:_string_
+- **name**:_string_
+- **authorization**:_integer_ (admin, operator)
+
+### Customer
 - ~~**login**:_string_~~
 - **email**:_string_
 - **password**:_string_
@@ -7,7 +14,7 @@
 - **phone**:_string_
 - **status**:_integer_ (active, inactive, blocked)
 - ~~**fidelity**:_integer_ (never_bought, new, variable, high_fidelity)~~
-- **authorization**:_integer_ (regular, admin, operator)
+- ~~**authorization**:_integer_ (regular, admin, operator)~~
 
 ### Address
 - **street**:_string_
