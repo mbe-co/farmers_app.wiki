@@ -14,7 +14,7 @@
 
 ## Administrador
 - clientes
-  - visualizar clientes
+  - [ ] visualizar clientes
   - bloquear cliente
 - pedidos
   - visualizar pedidos da semana
