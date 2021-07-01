@@ -14,13 +14,20 @@
 
 ## Administrador
 - clientes
-  - [ ] visualizar clientes
+  - visualizar clientes ✔️ 
   - bloquear cliente
 - pedidos
   - visualizar pedidos da semana
   - visualizar histórico de pedidos
+- categorias
+  - visualizar categorias ✔️ 
+  - editar ✔️ 
+  - deletar ✔️ 
 - produtos
-  - adicionar produtos
+  - adicionar produtos ✔️ 
+  - editar ✔️ 
+  - ver detalhes ✔️ 
+  - deletar ✔️ 
   - modificar status [visível/ não visível] de produtos
 - pedidão
   - ver pedidão
