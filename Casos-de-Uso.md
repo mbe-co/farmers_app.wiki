@@ -1,6 +1,6 @@
 ## Consumidor
 - cadastrar conta    ---> recebe email de boas vindas
-- fazer login
+- fazer login ✔️
 - editar perfil
 - ver histórico de compras
 - ver detalhes de compra realizada
