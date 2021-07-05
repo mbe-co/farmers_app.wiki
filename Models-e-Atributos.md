@@ -28,11 +28,13 @@
 
 ### Category
 - **name**:_string_
+- index :name, unique: true
 
 ### Product
 - **name**:_string_
 - **category**:_references_
 - **status**:_integer_
+- index :name, unique: true
 
 ### Order
 - **custumer**:_references_
