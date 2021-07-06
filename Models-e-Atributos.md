@@ -3,7 +3,7 @@
 - **password**:_string_
 - **confirm_password**:_string_
 - **name**:_string_
-- **authorization**:_integer_ (admin, operator)
+- **role**:_integer_ (admin, operator)
 
 ### Customer
 - ~~**login**:_string_~~
