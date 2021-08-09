@@ -37,11 +37,10 @@
 - index :name, unique: true
 
 ### Order
-- **custumer**:_references_
+- **customer**:_references_
 - **date**:_datetime_
 - **due_date**:_datetime_
 - **status**:_integer_ (confirmed, payed, delivered)
-- **product**:_references_  <----- tive dúvidas nesse nxn
 
 ### OrderProduct
 - **order**:_references_
