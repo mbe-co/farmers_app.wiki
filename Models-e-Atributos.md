@@ -38,9 +38,12 @@
 
 ### Order
 - **customer**:_references_
-- **date**:_datetime_
-- **due_date**:_datetime_
+- **date**:_date_
+- **due_date**:_date_
 - **status**:_integer_ (confirmed, payed, delivered)
+- **price_products**:_decimal{14,2}_
+- **delivery_tax**:_decimal{14,2}_
+- **total**:_decimal{14,2}_
 
 ### OrderProduct
 - **order**:_references_
